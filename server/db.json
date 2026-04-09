@@ -1,0 +1,94 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Design wireframes",
+      "description": "Create low-fidelity wireframes for the dashboard screens.",
+      "status": "done"
+    },
+    {
+      "id": 2,
+      "title": "Set up project repo",
+      "description": "Initialise Git repository and configure the CI/CD pipeline.",
+      "status": "done"
+    },
+    {
+      "id": 3,
+      "title": "Build auth flow",
+      "description": "Implement login, registration, and JWT refresh token logic.",
+      "status": "in-progress"
+    },
+    {
+      "id": 4,
+      "title": "Write unit tests",
+      "description": "Cover all service-layer functions with Jest and RTL tests.",
+      "status": "todo"
+    },
+    {
+      "id": 5,
+      "title": "Create dashboard layout",
+      "description": "Build responsive layout with sidebar and header.",
+      "status": "done"
+    },
+    {
+      "id": 6,
+      "title": "Implement task API",
+      "description": "Create CRUD endpoints for task management.",
+      "status": "in-progress"
+    },
+    {
+      "id": 7,
+      "title": "Add loading skeletons",
+      "description": "Display skeleton UI while fetching data.",
+      "status": "todo"
+    },
+    {
+      "id": 8,
+      "title": "Dark mode support",
+      "description": "Add theme toggle and persist preference in localStorage.",
+      "status": "todo"
+    },
+    {
+      "id": 9,
+      "title": "Form validation",
+      "description": "Add client-side validation using Yup or Zod.",
+      "status": "in-progress"
+    },
+    {
+      "id": 10,
+      "title": "Error handling",
+      "description": "Handle API failures with toast notifications.",
+      "status": "todo"
+    },
+    {
+      "id": 11,
+      "title": "Pagination",
+      "description": "Implement server-side pagination for task list.",
+      "status": "todo"
+    },
+    {
+      "id": 12,
+      "title": "Search feature",
+      "description": "Add search filter by task title.",
+      "status": "in-progress"
+    },
+    {
+      "id": 13,
+      "title": "User profile page",
+      "description": "Create editable user profile screen.",
+      "status": "todo"
+    },
+    {
+      "id": 14,
+      "title": "Accessibility fixes",
+      "description": "Improve keyboard navigation and ARIA labels.",
+      "status": "todo"
+    },
+    {
+      "id": 15,
+      "title": "Deploy to production",
+      "description": "Deploy frontend and backend to cloud environment.",
+      "status": "todo"
+    }
+  ]
+}

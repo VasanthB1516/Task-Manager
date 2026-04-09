@@ -1,0 +1,40 @@
+.bar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 400;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #d5d5d3;
+  background: transparent;
+  color: #555553;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.btn:hover {
+  background: #f0f0ee;
+}
+
+.btn.active {
+  background: #e6f1fb;
+  border-color: #b5d4f4;
+  color: #0c447c;
+  font-weight: 500;
+}
+
+.count {
+  font-size: 11px;
+  opacity: 0.7;
+  min-width: 14px;
+  text-align: center;
+}

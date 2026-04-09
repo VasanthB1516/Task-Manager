@@ -1,0 +1,122 @@
+.panel {
+  background: #ffffff;
+  border: 1px solid #e5e5e3;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.panelTitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.editingHint {
+  font-size: 12px;
+  color: #185fa5;
+  background: #e6f1fb;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin-bottom: 14px;
+}
+
+.field {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555553;
+}
+
+.required {
+  color: #a32d2d;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  font-family: inherit;
+  border: 1px solid #d5d5d3;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1a1a1a;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: #7f77dd;
+  box-shadow: 0 0 0 3px rgba(127, 119, 221, 0.15);
+}
+
+.inputError {
+  border-color: #e24b4a;
+}
+
+.inputError:focus {
+  box-shadow: 0 0 0 3px rgba(226, 75, 74, 0.15);
+}
+
+.textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.errorMsg {
+  font-size: 12px;
+  color: #a32d2d;
+}
+
+.btnRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.submitBtn,
+.cancelBtn {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.12s ease;
+}
+
+.submitBtn {
+  background: #e6f1fb;
+  border-color: #b5d4f4;
+  color: #0c447c;
+}
+
+.submitBtn:hover {
+  background: #cce3f8;
+}
+
+.cancelBtn {
+  background: transparent;
+  border-color: #d5d5d3;
+  color: #555553;
+}
+
+.cancelBtn:hover {
+  background: #f5f5f3;
+}
+
+.submitBtn:active,
+.cancelBtn:active {
+  transform: scale(0.97);
+}

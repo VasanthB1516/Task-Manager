@@ -1,0 +1,24 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.02em;
+}
+
+.todo {
+  background: #f1efe8;
+  color: #5f5e5a;
+}
+
+.in-progress {
+  background: #e6f1fb;
+  color: #0c447c;
+}
+
+.done {
+  background: #eaf3de;
+  color: #3b6d11;
+}

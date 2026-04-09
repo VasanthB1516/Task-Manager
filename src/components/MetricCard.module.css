@@ -1,0 +1,37 @@
+.card {
+  background: #f5f5f3;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #888886;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: 500;
+  color: #1a1a1a;
+  line-height: 1.1;
+}
+
+.value.success {
+  color: #3b6d11;
+}
+
+.value.info {
+  color: #185fa5;
+}
+
+.value.warning {
+  color: #854f0b;
+}

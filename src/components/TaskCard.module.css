@@ -1,0 +1,76 @@
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e5e3;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  border-color: #c8c8c5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1a1a1a;
+  line-height: 1.4;
+}
+
+.description {
+  font-size: 13px;
+  color: #666664;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.editBtn,
+.deleteBtn {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 14px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.editBtn {
+  background: #f0f4ff;
+  border-color: #c7d7f5;
+  color: #1a3d8a;
+}
+
+.editBtn:hover {
+  background: #dce9ff;
+}
+
+.deleteBtn {
+  background: #fff0f0;
+  border-color: #f5c5c5;
+  color: #8a1a1a;
+}
+
+.deleteBtn:hover {
+  background: #ffe0e0;
+}
+
+.editBtn:active,
+.deleteBtn:active {
+  transform: scale(0.97);
+}
